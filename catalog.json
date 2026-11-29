@@ -1,7 +1,7 @@
 {
   "archive_name": "논문 보관함",
   "schema_version": 2,
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-11-29",
   "timezone": "Asia/Seoul",
   "repository_url": "https://github.com/kim-sang-hyeob/paper-archive",
   "repository_visibility": "public",
@@ -718,6 +718,32 @@
       "sources": ["https://arxiv.org/abs/2610.11723v5", "https://arxiv.org/html/2610.11723v5"],
       "source_sections": ["arXiv abstract, authors, and v1/v5 submission metadata", "Introduction, benchmark design, and evaluation overview"],
       "source_checked_on": "2026-11-26",
+      "pdf_saved_locally": false
+    },
+    {
+      "arxiv_id": "2611.32445",
+      "version_checked": "v1",
+      "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+      "method_name": "M2R",
+      "authors": ["Joonghyuk Shin", "Alex Trevithick", "Katarína Tóthová", "Liyuan Zhu", "Shengyu Huang", "Jaesik Park", "Shalini De Mello", "Laura Leal-Taixé", "Riccardo de Lutio", "Haithem Turki"],
+      "submitted_on": "2026-11-24",
+      "added_on": "2026-11-29",
+      "reading_status": "미독",
+      "paper_type": "방법론",
+      "primary_topic": "code-world-model",
+      "topics": ["code-world-model", "video-world-models", "video-generation"],
+      "categories": ["외형 유지", "장면 기억", "Surface Memory", "생성 렌더링", "다중 에이전트 일관성"],
+      "summary_ko": "생성 특징을 물체 좌표계의 메시 표면에 저장하고 다시 읽어, 재방문·물체 이동·여러 에이전트의 시점 사이에서 외형을 유지하는 causal 비디오 렌더러.",
+      "retrieval_keywords": ["A Mesh to Remember", "Mesh to Remember", "M2R", "persistent appearance", "surface memory", "mesh surface", "object coordinate frame", "generative rendering", "causal video renderer", "revisit consistency", "object permanence", "multi-agent consistency", "Code World Model", "외형 유지", "외형 일관성", "장면 기억", "메시 표면 메모리", "재방문", "물체 이동", "다중 에이전트", "공유 메모리"],
+      "retrieval_hint": "추가 읽기 — 메시 표면에 생성 특징을 저장해 재방문·이동·다중 시점의 외형을 기억하는 M2R",
+      "user_note": null,
+      "original_url": "https://arxiv.org/abs/2611.32445",
+      "arxiv_url": "https://arxiv.org/abs/2611.32445",
+      "pdf_url": "https://arxiv.org/pdf/2611.32445v1",
+      "project_url": "https://research.nvidia.com/labs/sil/projects/m2r/",
+      "sources": ["https://arxiv.org/abs/2611.32445", "https://research.nvidia.com/labs/sil/projects/m2r/"],
+      "source_sections": ["arXiv abstract, authors, and v1 submission metadata", "Official project page: Abstract, Method, and Multi-Agent Environments"],
+      "source_checked_on": "2026-11-29",
       "pdf_saved_locally": false
     }
   ]

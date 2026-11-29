@@ -35,3 +35,4 @@
 | 미독 | [WorldRuler: Interactive World Modeling under Configurable Rules (WorldRuler)](../papers/2611.24869.md) | 방법론 | Code World Model | Code World Model 읽기 08 — WorldRuler |
 | 미독 | [ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds (ContextRenderer)](../papers/2611.25838.md) | 방법론 | Code World Model | Code World Model 읽기 09 — ContextRenderer |
 | 미독 | [Zing-1.0: A Playable World System Built on Controllable Rendering (Zing-1.0)](../papers/2611.27336.md) | 기술 보고서 | Code World Model | Code World Model 읽기 10 — Zing-1.0 |
+| 미독 | [A Mesh to Remember: Persistent Appearance for Interactive Video Worlds (M2R)](../papers/2611.32445.md) | 방법론 | Code World Model | 추가 읽기 — 메시 표면에 생성 특징을 저장해 재방문·이동·다중 시점의 외형을 기억하는 M2R |
