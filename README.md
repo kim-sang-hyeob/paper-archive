@@ -4,7 +4,7 @@
 
 [웹 보관함 열기](https://sanghyeop-paper-archive.sanghyeopkim.chatgpt.site)
 
-현재 27편, 미독 27편. 최근 수정일 2026-11-29.
+현재 28편, 미독 28편. 최근 수정일 2026-12-02.
 
 논문 링크만 보내면 기본으로 미독 등록, 대략 분류, 짧은 요약과 검색 키워드 작성을 거쳐 이 공개 GitHub 보관함에 추가합니다. 이미 보관한 논문은 기존 읽기 상태와 메모를 유지합니다.
 
@@ -39,6 +39,7 @@
 | 미독 | [OverSeer: Multi-Agent World Models Beyond What Agents See (OverSeer)](papers/2610.28554.md) | 방법론 | 비디오 월드 모델 | 고정 보조 카메라(CCTV 같은 시점)로 멀티 에이전트 월드 모델 일관성을 높인 논문 — MAC benchmark (overseers) |
 | 미독 | [MultiWorldBench: Do Independently Controlled Views Describe One Shared World?](papers/2610.11723.md) | 벤치마크 | 비디오 월드 모델 | Minecraft에서 한 플레이어가 부순 블록이 다른 플레이어가 돌아왔을 때도 사라져 있는지 확인하는 멀티플레이어 벤치마크 |
 | 미독 | [A Mesh to Remember: Persistent Appearance for Interactive Video Worlds (M2R)](papers/2611.32445.md) | 방법론 | Code World Model | 추가 읽기 — 메시 표면에 생성 특징을 저장해 재방문·이동·다중 시점의 외형을 기억하는 M2R |
+| 미독 | [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond (GenRender)](papers/2612.02428.md) | 서베이 | Code World Model | 추가 읽기 — 비디오 모델을 외부 명세에 따르는 생성 렌더러로 정리한 GenRender 서베이 |
 
 초록과 공식 프로젝트 페이지를 바탕으로 초벌 분류했습니다. 읽기 상태는 사용자의 상태입니다.
 
@@ -46,15 +47,15 @@
 
 한 논문이 여러 주제에 속할 수 있습니다. 서베이와 방법론은 유형으로, 미독과 완독은 읽기 상태로 따로 관리합니다.
 
-- [비디오 월드 모델](topics/video-world-models.md): 18편. 영상으로 세계 상태와 시간에 따른 변화를 모델링하는 연구.
+- [비디오 월드 모델](topics/video-world-models.md): 19편. 영상으로 세계 상태와 시간에 따른 변화를 모델링하는 연구.
 - [비디오 이해](topics/video-understanding.md): 1편. 영상의 의미, 공간, 시간, 물리 및 인과 관계를 이해하는 연구.
-- [비디오 생성](topics/video-generation.md): 11편. 영상을 생성하거나 편집하고 미래 장면을 예측하는 연구.
+- [비디오 생성](topics/video-generation.md): 12편. 영상을 생성하거나 편집하고 미래 장면을 예측하는 연구.
 - [행동 학습과 에이전트](topics/embodied-agents.md): 5편. 관측과 영상 계획을 실제 행동, 제어, 환경 상호작용으로 연결하는 연구.
 - [위치·상태 전이 (pos transition)](topics/pos-transition.md): 3편. 위치·상태 전이 모델링을 위해 참고한 논문.
 - [RL + Diffusion](topics/rl-diffusion.md): 4편. 강화학습으로 diffusion·flow matching 생성 모델을 최적화하는 연구.
 - [Diffusion 증류](topics/diffusion-distillation.md): 2편. Diffusion 생성 모델을 한 번 또는 소수의 생성 단계로 가속하는 증류·분포 매칭 연구.
 - [표현 학습](topics/representation-learning.md): 1편. 모델이 학습한 표현의 구조와 정렬·수렴을 다루는 연구.
-- [Code World Model](topics/code-world-model.md): 11편. 코드로 실행되는 세계·규칙과 생성 렌더러를 다루는 논문 읽기 목록.
+- [Code World Model](topics/code-world-model.md): 12편. 코드로 실행되는 세계·규칙과 생성 렌더러를 다루는 논문 읽기 목록.
 
 ## 내용으로 다시 찾기
 

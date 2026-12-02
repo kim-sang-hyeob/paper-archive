@@ -24,3 +24,4 @@
 | 미독 | [OverSeer: Multi-Agent World Models Beyond What Agents See (OverSeer)](../papers/2610.28554.md) | 방법론 | 비디오 월드 모델 | 고정 보조 카메라(CCTV 같은 시점)로 멀티 에이전트 월드 모델 일관성을 높인 논문 — MAC benchmark (overseers) |
 | 미독 | [MultiWorldBench: Do Independently Controlled Views Describe One Shared World?](../papers/2610.11723.md) | 벤치마크 | 비디오 월드 모델 | Minecraft에서 한 플레이어가 부순 블록이 다른 플레이어가 돌아왔을 때도 사라져 있는지 확인하는 멀티플레이어 벤치마크 |
 | 미독 | [A Mesh to Remember: Persistent Appearance for Interactive Video Worlds (M2R)](../papers/2611.32445.md) | 방법론 | Code World Model | 추가 읽기 — 메시 표면에 생성 특징을 저장해 재방문·이동·다중 시점의 외형을 기억하는 M2R |
+| 미독 | [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond (GenRender)](../papers/2612.02428.md) | 서베이 | Code World Model | 추가 읽기 — 비디오 모델을 외부 명세에 따르는 생성 렌더러로 정리한 GenRender 서베이 |
